@@ -1,60 +1,84 @@
-# 🚀 Neekitasingh Rajput | Portfolio Website
+# Neekitasingh Rajput | Portfolio
 
-**Personal portfolio of a Data Science and Mathematics undergraduate: research, projects, experience and awards.**
+Personal portfolio website of Neekitasingh Rajput, a B.Sc. Data Science and Mathematics student at CHRIST (Deemed to be University), Bengaluru.
 
-🔗 **Live site:** https://neekitasingh-rajput.github.io
+**Live site:** https://neekitasingh-rajput.github.io/
 
----
+## About
 
-## ✨ Features
+The site presents my research, projects, experience and credentials in one place. It covers:
 
-- Responsive layout with a mobile hamburger menu
-- Sections for About, Skills, Research, Projects, Experience, Leadership, Awards, Volunteering and Journey
-- Scroll animations, active nav highlighting and a typing effect in the hero
-- Downloadable resume (PDF)
+- Quantum machine learning research and publications
+- Software and data projects, including a Manufacturing Execution System built at Newen Systems
+- Education, skills and relevant coursework
+- Leadership, volunteering and achievements
+- Certificates and a downloadable resume
 
----
+## Sections
 
-## 🛠️ Tech Stack
+| Section | Content |
+| --- | --- |
+| Home | Introduction, resume download and profile links |
+| About | Background, focus areas and key numbers |
+| Education | Degree, school record and relevant coursework |
+| Skills | Programming, web, data science, databases, BI, cloud and languages |
+| Research | Conference papers and journal manuscript, with ORCID profile |
+| Projects | Featured projects with code links where public |
+| Experience | Professional experience, leadership and community work |
+| Achievements | Awards and certificates |
+| Contact | Email, location and professional profiles |
 
-| Layer | Technology |
-|-------|------------|
-| Markup | HTML5 |
-| Styling | CSS3 (custom properties, grid, flexbox) |
-| Behaviour | Vanilla JavaScript |
-| Icons | Font Awesome 6 |
-| Hosting | GitHub Pages |
+## Tech Stack
 
----
+- HTML5, CSS3 and vanilla JavaScript, with no build step
+- Font Awesome 6 for icons
+- Hosted on GitHub Pages
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 neekitasingh-rajput.github.io/
-├── index.html
-├── style.css
-├── script.js
-├── logo.jpg
-├── resume.pdf
-├── README.md
-└── LICENSE
+|-- index.html
+|-- style.css
+|-- script.js
+|-- resume.pdf
+|-- logo.jpg
+|-- favicon.ico
+|-- favicon-16x16.png
+|-- favicon-32x32.png
+|-- apple-touch-icon.png
+|-- assets/
+|   |-- og-image.png
+|   `-- certificates/
+|-- LICENSE
+`-- README.md
 ```
 
----
+## Run Locally
 
-## 🚀 Run Locally
+No installation is needed. Clone the repository and open `index.html` in a browser, or serve the folder with any static server:
 
-1. Clone the repository
-   ```bash
-   git clone https://github.com/Neekitasingh-Rajput/neekitasingh-rajput.github.io.git
-   ```
-2. Open `index.html` in any browser.
+```bash
+git clone https://github.com/Neekitasingh-Rajput/neekitasingh-rajput.github.io.git
+cd neekitasingh-rajput.github.io
+python -m http.server 8000
+```
 
----
+Then visit http://localhost:8000.
 
-## 👩‍💻 Author
+## Updating Content
 
-**Neekitasingh Rajput**
-B.Sc. Data Science and Mathematics, CHRIST (Deemed to be University), Bengaluru
+- **Resume:** replace `resume.pdf`. The download button keeps the filename `Neekitasingh_Rajput_Resume.pdf`.
+- **Certificates:** add a full-size image and a 640 px wide thumbnail to `assets/certificates/`, then copy an existing `credential-card` block in `index.html`.
+- **Placeholder links:** items marked "coming soon" use a `project-link is-disabled` element. Replace it with a normal `<a class="project-link">` once the link is ready.
 
-[LinkedIn](https://www.linkedin.com/in/neekitasingh-rajput) · [GitHub](https://github.com/Neekitasingh-Rajput)
+## Contact
+
+- Email: rajputneekitasingh@gmail.com
+- LinkedIn: https://www.linkedin.com/in/neekitasingh-rajput
+- GitHub: https://github.com/Neekitasingh-Rajput
+- ORCID: https://orcid.org/0009-0008-4499-3274
+
+## License
+
+Released under the MIT License. See the `LICENSE` file for details.
