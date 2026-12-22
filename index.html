@@ -2,11 +2,11 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>Neekitasingh Rajput | Data Science and Mathematics Portfolio</title>
     <meta name="description" content="Portfolio of Neekitasingh Rajput: Data Science and Mathematics student at CHRIST University working on quantum machine learning, AI and manufacturing software.">
     <meta name="author" content="Neekitasingh Rajput">
-    <meta name="theme-color" content="#e31837">
+    <meta name="theme-color" content="#0b1530">
     <link rel="canonical" href="https://neekitasingh-rajput.github.io/">
 
     <!-- Open Graph / social preview -->
@@ -26,8 +26,12 @@
     <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
     <link rel="apple-touch-icon" href="apple-touch-icon.png">
 
-    <link rel="stylesheet" href="style.css">
+    <!-- Fonts and icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&display=swap">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
 
     <script type="application/ld+json">
@@ -54,8 +58,8 @@
     <a class="skip-link" href="#main">Skip to content</a>
 
     <!-- Navigation -->
-    <nav class="navbar" aria-label="Primary">
-        <div class="nav-container">
+    <header class="navbar">
+        <nav class="nav-container" aria-label="Primary">
             <a href="#home" class="logo" aria-label="Back to top"><img src="logo.jpg" alt="NR logo"></a>
             <ul class="nav-menu" id="nav-menu">
                 <li><a href="#home">Home</a></li>
@@ -73,57 +77,64 @@
                 <span></span>
                 <span></span>
             </button>
-        </div>
-    </nav>
+        </nav>
+    </header>
 
     <main id="main">
         <!-- Hero Section -->
         <section id="home" class="hero">
-            <div class="hero-content">
-                <h1>Neekitasingh Rajput</h1>
-                <p class="subtitle">Data Science Developer | AI and Machine Learning | Researcher</p>
-                <p class="description">Final-year B.Sc. Data Science and Mathematics student at CHRIST (Deemed to be University), Bengaluru. I build software and research quantum machine learning, with work spanning manufacturing digitalization, AI applications and applied data science.</p>
-                <div class="hero-buttons">
-                    <a href="resume.pdf" class="btn btn-primary" download="Neekitasingh_Rajput_Resume.pdf"><i class="fas fa-download"></i> Resume</a>
-                    <a href="#research" class="btn btn-secondary">Publications</a>
-                    <a href="#projects" class="btn btn-secondary">Projects</a>
-                    <a href="#contact" class="btn btn-secondary">Contact</a>
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <h1>Neekitasingh Rajput</h1>
+                    <p class="subtitle">Data Science Developer | AI and Machine Learning | Researcher</p>
+                    <p class="description">Final-year B.Sc. Data Science and Mathematics student at CHRIST (Deemed to be University), Bengaluru. I build software and research quantum machine learning, with work spanning manufacturing digitalization, AI applications and applied data science.</p>
+                    <div class="hero-buttons">
+                        <a href="resume.pdf" class="btn btn-primary" download="Neekitasingh_Rajput_Resume.pdf"><i class="fas fa-download"></i> Resume</a>
+                        <a href="#research" class="btn btn-secondary">Publications</a>
+                        <a href="#projects" class="btn btn-secondary">Projects</a>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/neekitasingh-rajput" target="_blank" rel="noopener" aria-label="LinkedIn profile"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://github.com/Neekitasingh-Rajput" target="_blank" rel="noopener" aria-label="GitHub profile"><i class="fab fa-github"></i></a>
+                        <a href="https://orcid.org/0009-0008-4499-3274" target="_blank" rel="noopener" aria-label="ORCID profile"><i class="fab fa-orcid"></i></a>
+                        <a href="mailto:rajputneekitasingh@gmail.com" aria-label="Send an email"><i class="fas fa-envelope"></i></a>
+                    </div>
                 </div>
-                <div class="social-links">
-                    <a href="https://www.linkedin.com/in/neekitasingh-rajput" target="_blank" rel="noopener" aria-label="LinkedIn profile"><i class="fab fa-linkedin"></i></a>
-                    <a href="https://github.com/Neekitasingh-Rajput" target="_blank" rel="noopener" aria-label="GitHub profile"><i class="fab fa-github"></i></a>
-                    <a href="https://orcid.org/0009-0008-4499-3274" target="_blank" rel="noopener" aria-label="ORCID profile"><i class="fab fa-orcid"></i></a>
-                    <a href="mailto:rajputneekitasingh@gmail.com" aria-label="Send an email"><i class="fas fa-envelope"></i></a>
-                </div>
+                <figure class="hero-visual">
+                    <svg class="kernel-svg" viewBox="0 0 300 300" role="img" aria-label="Heatmap of a fidelity kernel matrix with two bright blocks for two classes" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="34" height="34" rx="5" fill="#e31837"/><rect x="38" y="0" width="34" height="34" rx="5" fill="#903172"/><rect x="76" y="0" width="34" height="34" rx="5" fill="#3a4cb0"/><rect x="114" y="0" width="34" height="34" rx="5" fill="#2e4db2"/><rect x="152" y="0" width="34" height="34" rx="5" fill="#21387e"/><rect x="190" y="0" width="34" height="34" rx="5" fill="#223981"/><rect x="228" y="0" width="34" height="34" rx="5" fill="#1d306c"/><rect x="266" y="0" width="34" height="34" rx="5" fill="#182857"/><rect x="0" y="38" width="34" height="34" rx="5" fill="#903172"/><rect x="38" y="38" width="34" height="34" rx="5" fill="#e31837"/><rect x="76" y="38" width="34" height="34" rx="5" fill="#982f6c"/><rect x="114" y="38" width="34" height="34" rx="5" fill="#354db3"/><rect x="152" y="38" width="34" height="34" rx="5" fill="#22387f"/><rect x="190" y="38" width="34" height="34" rx="5" fill="#21387e"/><rect x="228" y="38" width="34" height="34" rx="5" fill="#203476"/><rect x="266" y="38" width="34" height="34" rx="5" fill="#1e316d"/><rect x="0" y="76" width="34" height="34" rx="5" fill="#3a4cb0"/><rect x="38" y="76" width="34" height="34" rx="5" fill="#982f6c"/><rect x="76" y="76" width="34" height="34" rx="5" fill="#e31837"/><rect x="114" y="76" width="34" height="34" rx="5" fill="#a62b63"/><rect x="152" y="76" width="34" height="34" rx="5" fill="#1c2e66"/><rect x="190" y="76" width="34" height="34" rx="5" fill="#203679"/><rect x="228" y="76" width="34" height="34" rx="5" fill="#253d8c"/><rect x="266" y="76" width="34" height="34" rx="5" fill="#253d8c"/><rect x="0" y="114" width="34" height="34" rx="5" fill="#2e4db2"/><rect x="38" y="114" width="34" height="34" rx="5" fill="#354db3"/><rect x="76" y="114" width="34" height="34" rx="5" fill="#a62b63"/><rect x="114" y="114" width="34" height="34" rx="5" fill="#e31837"/><rect x="152" y="114" width="34" height="34" rx="5" fill="#1b2d64"/><rect x="190" y="114" width="34" height="34" rx="5" fill="#1d316d"/><rect x="228" y="114" width="34" height="34" rx="5" fill="#253e8d"/><rect x="266" y="114" width="34" height="34" rx="5" fill="#21377d"/><rect x="0" y="152" width="34" height="34" rx="5" fill="#21387e"/><rect x="38" y="152" width="34" height="34" rx="5" fill="#22387f"/><rect x="76" y="152" width="34" height="34" rx="5" fill="#1c2e66"/><rect x="114" y="152" width="34" height="34" rx="5" fill="#1b2d64"/><rect x="152" y="152" width="34" height="34" rx="5" fill="#e31837"/><rect x="190" y="152" width="34" height="34" rx="5" fill="#a82a62"/><rect x="228" y="152" width="34" height="34" rx="5" fill="#404aac"/><rect x="266" y="152" width="34" height="34" rx="5" fill="#2b47a5"/><rect x="0" y="190" width="34" height="34" rx="5" fill="#223981"/><rect x="38" y="190" width="34" height="34" rx="5" fill="#21387e"/><rect x="76" y="190" width="34" height="34" rx="5" fill="#203679"/><rect x="114" y="190" width="34" height="34" rx="5" fill="#1d316d"/><rect x="152" y="190" width="34" height="34" rx="5" fill="#a82a62"/><rect x="190" y="190" width="34" height="34" rx="5" fill="#e31837"/><rect x="228" y="190" width="34" height="34" rx="5" fill="#883479"/><rect x="266" y="190" width="34" height="34" rx="5" fill="#4149ab"/><rect x="0" y="228" width="34" height="34" rx="5" fill="#1d306c"/><rect x="38" y="228" width="34" height="34" rx="5" fill="#203476"/><rect x="76" y="228" width="34" height="34" rx="5" fill="#253d8c"/><rect x="114" y="228" width="34" height="34" rx="5" fill="#253e8d"/><rect x="152" y="228" width="34" height="34" rx="5" fill="#404aac"/><rect x="190" y="228" width="34" height="34" rx="5" fill="#883479"/><rect x="228" y="228" width="34" height="34" rx="5" fill="#e31837"/><rect x="266" y="228" width="34" height="34" rx="5" fill="#a62b63"/><rect x="0" y="266" width="34" height="34" rx="5" fill="#182857"/><rect x="38" y="266" width="34" height="34" rx="5" fill="#1e316d"/><rect x="76" y="266" width="34" height="34" rx="5" fill="#253d8c"/><rect x="114" y="266" width="34" height="34" rx="5" fill="#21377d"/><rect x="152" y="266" width="34" height="34" rx="5" fill="#2b47a5"/><rect x="190" y="266" width="34" height="34" rx="5" fill="#4149ab"/><rect x="228" y="266" width="34" height="34" rx="5" fill="#a62b63"/><rect x="266" y="266" width="34" height="34" rx="5" fill="#e31837"/></svg>
+                    <figcaption>A quantum fidelity kernel for a two-class dataset. Bright blocks mark points the model sees as similar.</figcaption>
+                </figure>
             </div>
         </section>
 
         <!-- About Section -->
         <section id="about" class="section">
             <div class="container">
-                <h2 class="section-title">About Me</h2>
-                <div class="about-content">
+                <div class="section-head">
+                    <h2 class="section-title">About me</h2>
+                </div>
+                <div class="about-grid">
                     <div class="about-text">
                         <p>I'm a final-year B.Sc. Data Science and Mathematics student at CHRIST (Deemed to be University), Bengaluru. My research is on quantum kernel methods for medical classification, supervised by Dr. Apash Roy, and I have presented it at international conferences in Turkey and Mauritius.</p>
                         <p>From October 2025 to October 2026 I worked as a Data Science Developer at Newen Systems in Vadodara. There I built NEWEN 4.0, a full-stack Manufacturing Execution System for Battery Energy Storage System (BESS) panel production, using React, Django, PostgreSQL and Azure, and turned shop-floor requirements into working software.</p>
                         <p>Outside class I lead and volunteer: Vertical Head of CodeSnaps at STADA, student representative at the SDG Cell, Event Head for SQL Sniper at DataMaze 2025, and a personal academic tutor for five years. I also compete in hackathons and enjoy problems that sit between mathematics and software.</p>
-                        <div class="about-stats">
-                            <div class="stat">
-                                <h3>3.89</h3>
-                                <p>CGPA / 4.00</p>
-                            </div>
-                            <div class="stat">
-                                <h3>3</h3>
-                                <p>Research Papers</p>
-                            </div>
-                            <div class="stat">
-                                <h3>2</h3>
-                                <p>International Conferences</p>
-                            </div>
-                            <div class="stat">
-                                <h3>2</h3>
-                                <p>National Hackathons</p>
-                            </div>
+                    </div>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <strong>3.89</strong>
+                            <span>CGPA out of 4.00</span>
+                        </div>
+                        <div class="stat">
+                            <strong>3</strong>
+                            <span>Research papers</span>
+                        </div>
+                        <div class="stat">
+                            <strong>2</strong>
+                            <span>International conferences</span>
+                        </div>
+                        <div class="stat">
+                            <strong>2</strong>
+                            <span>National hackathons</span>
                         </div>
                     </div>
                 </div>
@@ -133,11 +144,13 @@
         <!-- Education Section -->
         <section id="education" class="section alt">
             <div class="container">
-                <h2 class="section-title">Education</h2>
-                <div class="projects-grid projects-grid-two">
-                    <div class="project-card">
-                        <div class="project-header">
-                            <i class="fas fa-graduation-cap"></i>
+                <div class="section-head">
+                    <h2 class="section-title">Education</h2>
+                </div>
+                <div class="card-grid cols-2">
+                    <article class="card">
+                        <div class="card-head">
+                            <span class="card-icon"><i class="fas fa-graduation-cap"></i></span>
                             <h3>B.Sc. Data Science and Mathematics</h3>
                         </div>
                         <p class="card-meta">CHRIST (Deemed to be University), Bengaluru | Jun 2024 to May 2027 (expected)</p>
@@ -146,10 +159,10 @@
                             <li>Meritorious Scholarship for 2025-26 (top 5% of the batch)</li>
                             <li>Undergraduate research under Dr. Apash Roy, Department of Statistics and Data Science</li>
                         </ul>
-                    </div>
-                    <div class="project-card">
-                        <div class="project-header">
-                            <i class="fas fa-school"></i>
+                    </article>
+                    <article class="card">
+                        <div class="card-head">
+                            <span class="card-icon"><i class="fas fa-school"></i></span>
                             <h3>Senior Secondary and Secondary (CBSE)</h3>
                         </div>
                         <p class="card-meta">Adani Vidya Mandir, Ahmedabad</p>
@@ -158,114 +171,116 @@
                             <li>Class X: 92.67% (May 2022)</li>
                             <li>PM YASASVI Scholarship, State Rank 1 in Gujarat (2023)</li>
                         </ul>
-                    </div>
+                    </article>
                 </div>
                 <h3 class="subsection-title">Relevant coursework</h3>
-                <div class="course-tags">
-                    <span class="course-tag">Machine Learning</span>
-                    <span class="course-tag">Neural Networks and Deep Learning</span>
-                    <span class="course-tag">Linear Algebra</span>
-                    <span class="course-tag">Real Analysis</span>
-                    <span class="course-tag">Abstract Algebra</span>
-                    <span class="course-tag">Discrete Mathematics</span>
-                    <span class="course-tag">Graph Theory</span>
-                    <span class="course-tag">Numerical Methods</span>
-                    <span class="course-tag">Differential Equations</span>
-                    <span class="course-tag">Mathematical Modelling</span>
-                    <span class="course-tag">Inferential Statistics</span>
-                    <span class="course-tag">Regression</span>
-                    <span class="course-tag">Data Structures</span>
-                    <span class="course-tag">Operating Systems</span>
-                    <span class="course-tag">Database Management Systems</span>
-                    <span class="course-tag">Cloud Computing</span>
-                    <span class="course-tag">Business Intelligence</span>
-                    <span class="course-tag">Data Visualization</span>
-                    <span class="course-tag">Web Technology</span>
-                    <span class="course-tag">Computational Mathematics with Python</span>
-                </div>
+                <ul class="tag-row tag-row-lg">
+                    <li class="tag">Machine Learning</li>
+                    <li class="tag">Neural Networks and Deep Learning</li>
+                    <li class="tag">Linear Algebra</li>
+                    <li class="tag">Real Analysis</li>
+                    <li class="tag">Abstract Algebra</li>
+                    <li class="tag">Discrete Mathematics</li>
+                    <li class="tag">Graph Theory</li>
+                    <li class="tag">Numerical Methods</li>
+                    <li class="tag">Differential Equations</li>
+                    <li class="tag">Mathematical Modelling</li>
+                    <li class="tag">Inferential Statistics</li>
+                    <li class="tag">Regression</li>
+                    <li class="tag">Data Structures</li>
+                    <li class="tag">Operating Systems</li>
+                    <li class="tag">Database Management Systems</li>
+                    <li class="tag">Cloud Computing</li>
+                    <li class="tag">Business Intelligence</li>
+                    <li class="tag">Data Visualization</li>
+                    <li class="tag">Web Technology</li>
+                    <li class="tag">Computational Mathematics with Python</li>
+                </ul>
             </div>
         </section>
 
         <!-- Skills Section -->
         <section id="skills" class="section">
             <div class="container">
-                <h2 class="section-title">Technical Skills</h2>
-                <div class="skills-grid">
-                    <div class="skill-category">
+                <div class="section-head">
+                    <h2 class="section-title">Technical skills</h2>
+                </div>
+                <div class="skill-grid">
+                    <div class="card">
                         <h3>Programming</h3>
-                        <div class="skill-items">
-                            <span class="skill-tag">Python</span>
-                            <span class="skill-tag">SQL</span>
-                            <span class="skill-tag">JavaScript</span>
-                            <span class="skill-tag">HTML</span>
-                            <span class="skill-tag">CSS</span>
-                        </div>
+                        <ul class="tag-row">
+                            <li class="tag">Python</li>
+                            <li class="tag">SQL</li>
+                            <li class="tag">JavaScript</li>
+                            <li class="tag">HTML</li>
+                            <li class="tag">CSS</li>
+                        </ul>
                     </div>
-                    <div class="skill-category">
-                        <h3>Web and Backend</h3>
-                        <div class="skill-items">
-                            <span class="skill-tag">React.js</span>
-                            <span class="skill-tag">Angular.js</span>
-                            <span class="skill-tag">Django</span>
-                            <span class="skill-tag">REST APIs</span>
-                        </div>
+                    <div class="card">
+                        <h3>Web and backend</h3>
+                        <ul class="tag-row">
+                            <li class="tag">React.js</li>
+                            <li class="tag">Angular.js</li>
+                            <li class="tag">Django</li>
+                            <li class="tag">REST APIs</li>
+                        </ul>
                     </div>
-                    <div class="skill-category">
-                        <h3>Data Science and ML</h3>
-                        <div class="skill-items">
-                            <span class="skill-tag">Pandas</span>
-                            <span class="skill-tag">NumPy</span>
-                            <span class="skill-tag">Scikit-learn</span>
-                            <span class="skill-tag">Matplotlib</span>
-                            <span class="skill-tag">RAG</span>
-                            <span class="skill-tag">Gemini API</span>
-                        </div>
+                    <div class="card">
+                        <h3>Data science and ML</h3>
+                        <ul class="tag-row">
+                            <li class="tag">Pandas</li>
+                            <li class="tag">NumPy</li>
+                            <li class="tag">Scikit-learn</li>
+                            <li class="tag">Matplotlib</li>
+                            <li class="tag">RAG</li>
+                            <li class="tag">Gemini API</li>
+                        </ul>
                     </div>
-                    <div class="skill-category">
-                        <h3>Quantum and Research</h3>
-                        <div class="skill-items">
-                            <span class="skill-tag">Qiskit</span>
-                            <span class="skill-tag">Statistical Analysis</span>
-                            <span class="skill-tag">Mathematical Modelling</span>
-                            <span class="skill-tag">Model Evaluation</span>
-                            <span class="skill-tag">LaTeX</span>
-                        </div>
+                    <div class="card">
+                        <h3>Quantum and research</h3>
+                        <ul class="tag-row">
+                            <li class="tag">Qiskit</li>
+                            <li class="tag">Statistical Analysis</li>
+                            <li class="tag">Mathematical Modelling</li>
+                            <li class="tag">Model Evaluation</li>
+                            <li class="tag">LaTeX</li>
+                        </ul>
                     </div>
-                    <div class="skill-category">
+                    <div class="card">
                         <h3>Databases</h3>
-                        <div class="skill-items">
-                            <span class="skill-tag">PostgreSQL</span>
-                            <span class="skill-tag">MySQL</span>
-                            <span class="skill-tag">MongoDB</span>
-                            <span class="skill-tag">SQLite</span>
-                        </div>
+                        <ul class="tag-row">
+                            <li class="tag">PostgreSQL</li>
+                            <li class="tag">MySQL</li>
+                            <li class="tag">MongoDB</li>
+                            <li class="tag">SQLite</li>
+                        </ul>
                     </div>
-                    <div class="skill-category">
+                    <div class="card">
                         <h3>Visualization and BI</h3>
-                        <div class="skill-items">
-                            <span class="skill-tag">Power BI</span>
-                            <span class="skill-tag">Tableau</span>
-                            <span class="skill-tag">Excel</span>
-                            <span class="skill-tag">Dashboards</span>
-                        </div>
+                        <ul class="tag-row">
+                            <li class="tag">Power BI</li>
+                            <li class="tag">Tableau</li>
+                            <li class="tag">Excel</li>
+                            <li class="tag">Dashboards</li>
+                        </ul>
                     </div>
-                    <div class="skill-category">
-                        <h3>Cloud and Tools</h3>
-                        <div class="skill-items">
-                            <span class="skill-tag">Azure</span>
-                            <span class="skill-tag">Git</span>
-                            <span class="skill-tag">GitHub</span>
-                            <span class="skill-tag">Postman</span>
-                        </div>
+                    <div class="card">
+                        <h3>Cloud and tools</h3>
+                        <ul class="tag-row">
+                            <li class="tag">Azure</li>
+                            <li class="tag">Git</li>
+                            <li class="tag">GitHub</li>
+                            <li class="tag">Postman</li>
+                        </ul>
                     </div>
-                    <div class="skill-category">
+                    <div class="card">
                         <h3>Languages</h3>
-                        <div class="skill-items">
-                            <span class="skill-tag">English (Fluent)</span>
-                            <span class="skill-tag">Hindi (Native)</span>
-                            <span class="skill-tag">Gujarati (Native)</span>
-                            <span class="skill-tag">German (Elementary)</span>
-                        </div>
+                        <ul class="tag-row">
+                            <li class="tag">English (Fluent)</li>
+                            <li class="tag">Hindi (Native)</li>
+                            <li class="tag">Gujarati (Native)</li>
+                            <li class="tag">German (Elementary)</li>
+                        </ul>
                     </div>
                 </div>
             </div>
@@ -274,50 +289,52 @@
         <!-- Research & Publications Section -->
         <section id="research" class="section alt">
             <div class="container">
-                <h2 class="section-title">Research and Publications</h2>
-                <p class="section-lead">Quantum kernel methods for classification, with co-author and supervisor Dr. Apash Roy, Department of Statistics and Data Science, CHRIST.</p>
-                <div class="projects-grid">
-                    <div class="project-card">
-                        <div class="project-header">
-                            <i class="fas fa-atom"></i>
+                <div class="section-head">
+                    <h2 class="section-title">Research and publications</h2>
+                    <p class="section-lead">Quantum kernel methods for classification, with co-author and supervisor Dr. Apash Roy, Department of Statistics and Data Science, CHRIST.</p>
+                </div>
+                <div class="card-grid">
+                    <article class="card">
+                        <div class="card-head">
+                            <span class="card-icon"><i class="fas fa-atom"></i></span>
                             <h3>Quantum Kernel SVM Classification</h3>
                         </div>
                         <p>&ldquo;Demonstration and Analysis of Quantum Kernel Support Vector Classification in Real-Time Data Science Applications.&rdquo; Presented at the International Asian Congress on Contemporary Sciences XI, Konya, T&uuml;rkiye, November 2025, and published in the conference proceedings.</p>
-                        <div class="project-tags">
-                            <span>Quantum ML</span>
-                            <span>Conference Paper</span>
-                        </div>
-                        <a href="https://www.researchgate.net/publication/399734334_INTERNATIONAL_ASIAN_CONGRESS_ON_CONTEMPORARY_SCIENCES_-XI_PROCEEDINGS_BOOK" target="_blank" rel="noopener" class="project-link">View proceedings <i class="fas fa-arrow-right"></i></a>
-                    </div>
+                        <ul class="tag-row">
+                            <li class="tag">Quantum ML</li>
+                            <li class="tag">Conference paper</li>
+                        </ul>
+                        <a href="https://www.researchgate.net/publication/399734334_INTERNATIONAL_ASIAN_CONGRESS_ON_CONTEMPORARY_SCIENCES_-XI_PROCEEDINGS_BOOK" target="_blank" rel="noopener" class="card-link">View proceedings <i class="fas fa-arrow-right"></i></a>
+                    </article>
 
-                    <div class="project-card">
-                        <div class="project-header">
-                            <i class="fas fa-flask"></i>
+                    <article class="card">
+                        <div class="card-head">
+                            <span class="card-icon"><i class="fas fa-flask"></i></span>
                             <h3>Quantum Feature Mapping for Medical Diagnosis</h3>
                         </div>
                         <p>&ldquo;Optimized Quantum Feature Mapping and Kernel Computation for Medical Diagnostic Support Vector Classification.&rdquo; Presented at the 7th International Conference on Data Science and Applications (ICDSA 2026), VIT Mauritius, July 2026, for publication in Springer Lecture Notes in Networks and Systems (Scopus indexed).</p>
-                        <div class="project-tags">
-                            <span>Quantum ML</span>
-                            <span>Scopus Indexed</span>
-                        </div>
-                        <span class="project-link is-disabled" aria-disabled="true">Publication link coming soon</span>
-                    </div>
+                        <ul class="tag-row">
+                            <li class="tag">Quantum ML</li>
+                            <li class="tag">Scopus indexed</li>
+                        </ul>
+                        <span class="card-link is-disabled" aria-disabled="true">Publication link coming soon</span>
+                    </article>
 
-                    <div class="project-card">
-                        <div class="project-header">
-                            <i class="fas fa-file-alt"></i>
+                    <article class="card">
+                        <div class="card-head">
+                            <span class="card-icon"><i class="fas fa-file-lines"></i></span>
                             <h3>Hybrid Quantum-Classical Framework</h3>
                         </div>
                         <p>&ldquo;Quantum Fidelity Kernel and Support Vector Optimization in a Hybrid Quantum-Classical Classification Framework.&rdquo; Communicated for publication in June 2026.</p>
-                        <div class="project-tags">
-                            <span>Journal Manuscript</span>
-                            <span>Quantum ML</span>
-                        </div>
+                        <ul class="tag-row">
+                            <li class="tag">Journal manuscript</li>
+                            <li class="tag">Quantum ML</li>
+                        </ul>
                         <span class="status-badge"><i class="fas fa-hourglass-half"></i> Under review</span>
-                    </div>
+                    </article>
                 </div>
                 <div class="section-actions">
-                    <a href="https://orcid.org/0009-0008-4499-3274" target="_blank" rel="noopener" class="btn btn-accent"><i class="fab fa-orcid"></i> ORCID profile</a>
+                    <a href="https://orcid.org/0009-0008-4499-3274" target="_blank" rel="noopener" class="btn btn-dark"><i class="fab fa-orcid"></i> View ORCID profile</a>
                 </div>
             </div>
         </section>
@@ -325,91 +342,93 @@
         <!-- Projects Section -->
         <section id="projects" class="section">
             <div class="container">
-                <h2 class="section-title">Featured Projects</h2>
-                <div class="projects-grid">
-                    <div class="project-card">
-                        <div class="project-header">
-                            <i class="fas fa-industry"></i>
+                <div class="section-head">
+                    <h2 class="section-title">Featured projects</h2>
+                </div>
+                <div class="card-grid">
+                    <article class="card">
+                        <div class="card-head">
+                            <span class="card-icon"><i class="fas fa-industry"></i></span>
                             <h3>NEWEN 4.0 MES</h3>
                         </div>
                         <p>Manufacturing Execution System for Battery Energy Storage System (BESS) panel production at Newen Systems. Covers production tracking, quality inspection, testing, rework, role-based access, reporting and dashboards, and is used in live production.</p>
-                        <div class="project-tags">
-                            <span>React</span>
-                            <span>Django</span>
-                            <span>PostgreSQL</span>
-                            <span>Azure</span>
-                        </div>
-                        <span class="project-link is-disabled" aria-disabled="true">Private company system</span>
-                    </div>
+                        <ul class="tag-row">
+                            <li class="tag">React</li>
+                            <li class="tag">Django</li>
+                            <li class="tag">PostgreSQL</li>
+                            <li class="tag">Azure</li>
+                        </ul>
+                        <span class="card-link is-disabled" aria-disabled="true">Private company system</span>
+                    </article>
 
-                    <div class="project-card">
-                        <div class="project-header">
-                            <i class="fas fa-gavel"></i>
+                    <article class="card">
+                        <div class="card-head">
+                            <span class="card-icon"><i class="fas fa-gavel"></i></span>
                             <h3>Legal Lens</h3>
                         </div>
                         <p>AI-powered legal assistant that simplifies legal documents and answers legal questions using the Gemini API and Retrieval-Augmented Generation, with explanations in 22 languages.</p>
-                        <div class="project-tags">
-                            <span>React</span>
-                            <span>TypeScript</span>
-                            <span>Gemini API</span>
-                            <span>RAG</span>
-                        </div>
-                        <a href="https://github.com/Neekitasingh-Rajput/LegalLens" target="_blank" rel="noopener" class="project-link">View code <i class="fas fa-arrow-right"></i></a>
-                    </div>
+                        <ul class="tag-row">
+                            <li class="tag">React</li>
+                            <li class="tag">TypeScript</li>
+                            <li class="tag">Gemini API</li>
+                            <li class="tag">RAG</li>
+                        </ul>
+                        <a href="https://github.com/Neekitasingh-Rajput/LegalLens" target="_blank" rel="noopener" class="card-link">View code <i class="fas fa-arrow-right"></i></a>
+                    </article>
 
-                    <div class="project-card">
-                        <div class="project-header">
-                            <i class="fas fa-atom"></i>
+                    <article class="card">
+                        <div class="card-head">
+                            <span class="card-icon"><i class="fas fa-circle-nodes"></i></span>
                             <h3>Quantum Machine Learning</h3>
                         </div>
                         <p>Quantum kernel classification pipeline built with Qiskit on the Wisconsin Diagnostic Breast Cancer dataset: PCA, quantum feature maps and fidelity kernels, with a Quantum SVC compared against a classical RBF-kernel SVM.</p>
-                        <div class="project-tags">
-                            <span>Qiskit</span>
-                            <span>QSVC</span>
-                            <span>Scikit-learn</span>
-                        </div>
-                        <span class="project-link is-disabled" aria-disabled="true">Repository coming soon</span>
-                    </div>
+                        <ul class="tag-row">
+                            <li class="tag">Qiskit</li>
+                            <li class="tag">QSVC</li>
+                            <li class="tag">Scikit-learn</li>
+                        </ul>
+                        <a href="mailto:rajputneekitasingh@gmail.com?subject=Code%20request%3A%20Quantum%20Machine%20Learning" class="card-link">Code available upon request <i class="fas fa-envelope"></i></a>
+                    </article>
 
-                    <div class="project-card">
-                        <div class="project-header">
-                            <i class="fas fa-file-circle-check"></i>
+                    <article class="card">
+                        <div class="card-head">
+                            <span class="card-icon"><i class="fas fa-file-circle-check"></i></span>
                             <h3>Resume Optimizer</h3>
                         </div>
                         <p>Web application for resume analysis, ATS-style feedback and job matching. It started as a project at The Idea Company Startup Hackathon with Team Founders Fuel, where the team placed as First Runner-Up.</p>
-                        <div class="project-tags">
-                            <span>React</span>
-                            <span>TypeScript</span>
-                        </div>
-                        <a href="https://github.com/Neekitasingh-Rajput/Resume-Optimizer-and-Job-Matching" target="_blank" rel="noopener" class="project-link">View code <i class="fas fa-arrow-right"></i></a>
-                    </div>
+                        <ul class="tag-row">
+                            <li class="tag">React</li>
+                            <li class="tag">TypeScript</li>
+                        </ul>
+                        <a href="https://github.com/Neekitasingh-Rajput/Resume-Optimizer-and-Job-Matching" target="_blank" rel="noopener" class="card-link">View code <i class="fas fa-arrow-right"></i></a>
+                    </article>
 
-                    <div class="project-card">
-                        <div class="project-header">
-                            <i class="fas fa-rocket"></i>
+                    <article class="card">
+                        <div class="card-head">
+                            <span class="card-icon"><i class="fas fa-rocket"></i></span>
                             <h3>Escape Velocity</h3>
                         </div>
                         <p>Interactive AI quiz game built as a rocket launch: answer questions to assemble your rocket and send it to orbit. Graded project for the Artificial Intelligence course.</p>
-                        <div class="project-tags">
-                            <span>Web Game</span>
-                            <span>AI Course Project</span>
-                        </div>
-                        <a href="https://github.com/Neekitasingh-Rajput/Escape-Velocity" target="_blank" rel="noopener" class="project-link">View code <i class="fas fa-arrow-right"></i></a>
-                    </div>
+                        <ul class="tag-row">
+                            <li class="tag">Web game</li>
+                            <li class="tag">AI course project</li>
+                        </ul>
+                        <a href="https://github.com/Neekitasingh-Rajput/Escape-Velocity" target="_blank" rel="noopener" class="card-link">View code <i class="fas fa-arrow-right"></i></a>
+                    </article>
 
-                    <div class="project-card">
-                        <div class="project-header">
-                            <i class="fas fa-book-open"></i>
+                    <article class="card">
+                        <div class="card-head">
+                            <span class="card-icon"><i class="fas fa-book-open"></i></span>
                             <h3>Coursework Repositories</h3>
                         </div>
                         <p>Lab work and assignments from semester courses: Python, data structures, DBMS, machine learning, Tableau, web development, cloud computing and computational mathematics.</p>
-                        <div class="project-tags">
-                            <span>Jupyter</span>
-                            <span>SQL</span>
-                            <span>Tableau</span>
-                        </div>
-                        <a href="https://github.com/Neekitasingh-Rajput?tab=repositories" target="_blank" rel="noopener" class="project-link">Browse repositories <i class="fas fa-arrow-right"></i></a>
-                    </div>
+                        <ul class="tag-row">
+                            <li class="tag">Jupyter</li>
+                            <li class="tag">SQL</li>
+                            <li class="tag">Tableau</li>
+                        </ul>
+                        <a href="https://github.com/Neekitasingh-Rajput?tab=repositories" target="_blank" rel="noopener" class="card-link">Browse repositories <i class="fas fa-arrow-right"></i></a>
+                    </article>
                 </div>
             </div>
         </section>
@@ -417,74 +436,76 @@
         <!-- Experience Section -->
         <section id="experience" class="section alt">
             <div class="container">
-                <h2 class="section-title">Experience</h2>
+                <div class="section-head">
+                    <h2 class="section-title">Experience</h2>
+                </div>
                 <div class="timeline">
-                    <div class="timeline-item">
+                    <article class="timeline-item">
                         <div class="timeline-dot"></div>
-                        <div class="timeline-content">
+                        <div class="card">
                             <h3>Data Science Developer</h3>
-                            <p class="timeline-subtitle">Newen Systems Pvt. Ltd., Vadodara | Oct 2025 to Oct 2026</p>
-                            <ul>
+                            <p class="card-meta">Newen Systems Pvt. Ltd., Vadodara | Oct 2025 to Oct 2026</p>
+                            <ul class="card-list">
                                 <li>Built NEWEN 4.0, a Manufacturing Execution System for BESS panel production covering production tracking, quality inspection, testing, issue management, rework and workflow automation</li>
                                 <li>Delivered dashboards and reports that gave production teams live visibility for monitoring and decision-making</li>
                                 <li>Worked with production, quality assurance and engineering teams to turn operational requirements into software workflows</li>
                                 <li>Also built smaller internal tools for inspection, maintenance and production tracking</li>
                             </ul>
-                            <div class="project-tags">
-                                <span>Python</span>
-                                <span>Django</span>
-                                <span>React</span>
-                                <span>PostgreSQL</span>
-                                <span>Azure</span>
-                                <span>Power BI</span>
-                            </div>
+                            <ul class="tag-row">
+                                <li class="tag">Python</li>
+                                <li class="tag">Django</li>
+                                <li class="tag">React</li>
+                                <li class="tag">PostgreSQL</li>
+                                <li class="tag">Azure</li>
+                                <li class="tag">Power BI</li>
+                            </ul>
                         </div>
-                    </div>
+                    </article>
 
-                    <div class="timeline-item">
+                    <article class="timeline-item">
                         <div class="timeline-dot"></div>
-                        <div class="timeline-content">
+                        <div class="card">
                             <h3>Personal Academic Tutor</h3>
-                            <p class="timeline-subtitle">Self-employed, Ahmedabad | Jun 2019 to May 2024</p>
+                            <p class="card-meta">Self-employed, Ahmedabad | Jun 2019 to May 2024</p>
                             <p>Taught Mathematics, Science and English to 25+ students from Grades 4 to 10, with personalized lesson plans and a focus on academic improvement.</p>
                         </div>
-                    </div>
+                    </article>
                 </div>
 
                 <h3 class="subsection-title">Leadership and community</h3>
-                <div class="projects-grid projects-grid-two">
-                    <div class="project-card">
-                        <div class="project-header">
-                            <i class="fas fa-users"></i>
+                <div class="card-grid cols-2">
+                    <article class="card">
+                        <div class="card-head">
+                            <span class="card-icon"><i class="fas fa-users"></i></span>
                             <h3>Vertical Head, CodeSnaps</h3>
                         </div>
                         <p class="card-meta">STADA, CHRIST University | Jun 2025 to May 2026</p>
                         <p>Led the CodeSnaps vertical and planned departmental technical events. Event Head for SQL Sniper at DataMaze 2025, and Logistics and Hospitality Head for Inflectra and DataDyno 2026.</p>
-                    </div>
-                    <div class="project-card">
-                        <div class="project-header">
-                            <i class="fas fa-leaf"></i>
+                    </article>
+                    <article class="card">
+                        <div class="card-head">
+                            <span class="card-icon"><i class="fas fa-leaf"></i></span>
                             <h3>Student Representative, SDG Cell</h3>
                         </div>
                         <p class="card-meta">CHRIST University | Jun 2025 to May 2026</p>
                         <p>Coordinated logistics and volunteers for sustainability events, including the Digital EcoWarriors workshop, an e-waste management seminar with Disposify Inc. and Sustainability Week.</p>
-                    </div>
-                    <div class="project-card">
-                        <div class="project-header">
-                            <i class="fas fa-hand-holding-heart"></i>
+                    </article>
+                    <article class="card">
+                        <div class="card-head">
+                            <span class="card-icon"><i class="fas fa-hand-holding-heart"></i></span>
                             <h3>Community Volunteering</h3>
                         </div>
                         <p class="card-meta">Vonisha Service Foundation | Lions Clubs International</p>
                         <p>Service-learning volunteer with Vonisha Service Foundation (2024 to 2026) and volunteer at Lions Clubs free diabetes check-up camps near Bengaluru (2025).</p>
-                    </div>
-                    <div class="project-card">
-                        <div class="project-header">
-                            <i class="fas fa-lightbulb"></i>
+                    </article>
+                    <article class="card">
+                        <div class="card-head">
+                            <span class="card-icon"><i class="fas fa-lightbulb"></i></span>
                             <h3>Events and Learning</h3>
                         </div>
                         <p class="card-meta">2025</p>
                         <p>Reached Round 2 of EY Techathon 6.0. Attended the quantum science workshop and the international seminar on Quantum-Enhanced Intelligence at CHRIST, and Super Computing India (SCI) 2025.</p>
-                    </div>
+                    </article>
                 </div>
             </div>
         </section>
@@ -492,93 +513,95 @@
         <!-- Achievements & Credentials Section -->
         <section id="awards" class="section">
             <div class="container">
-                <h2 class="section-title">Achievements and Credentials</h2>
-                <div class="projects-grid">
-                    <div class="project-card">
-                        <div class="project-header">
-                            <i class="fas fa-award"></i>
-                            <h3>CHRIST Meritorious Scholarship</h3>
-                        </div>
-                        <p>Top 5% of the batch, academic year 2025-26 (June 2026)</p>
-                    </div>
-                    <div class="project-card">
-                        <div class="project-header">
-                            <i class="fas fa-medal"></i>
-                            <h3>PM YASASVI Scholarship</h3>
-                        </div>
-                        <p>State Rank 1, Gujarat (November 2023)</p>
-                    </div>
-                    <div class="project-card">
-                        <div class="project-header">
-                            <i class="fas fa-trophy"></i>
-                            <h3>The Idea Company Startup Hackathon</h3>
-                        </div>
-                        <p>First Runner-Up, national hackathon (July 2025)</p>
-                    </div>
-                    <div class="project-card">
-                        <div class="project-header">
-                            <i class="fas fa-flag-checkered"></i>
-                            <h3>Vision 2047 National Hackathon</h3>
-                        </div>
-                        <p>National Finalist, Karnataka Edition, RV College of Engineering (December 2025)</p>
-                    </div>
-                    <div class="project-card">
-                        <div class="project-header">
-                            <i class="fas fa-square-root-alt"></i>
-                            <h3>Math-O-Mania</h3>
-                        </div>
-                        <p>Runner-Up (Silver Medal), Sequence 2026 National Mathematics Fest (February 2026)</p>
-                    </div>
+                <div class="section-head">
+                    <h2 class="section-title">Achievements and credentials</h2>
                 </div>
+                <ul class="award-list">
+                    <li class="award">
+                        <span class="card-icon"><i class="fas fa-award"></i></span>
+                        <div>
+                            <h3>CHRIST Meritorious Scholarship</h3>
+                            <p>Top 5% of the batch, academic year 2025-26 (June 2026)</p>
+                        </div>
+                    </li>
+                    <li class="award">
+                        <span class="card-icon"><i class="fas fa-medal"></i></span>
+                        <div>
+                            <h3>PM YASASVI Scholarship</h3>
+                            <p>State Rank 1, Gujarat (November 2023)</p>
+                        </div>
+                    </li>
+                    <li class="award">
+                        <span class="card-icon"><i class="fas fa-trophy"></i></span>
+                        <div>
+                            <h3>The Idea Company Startup Hackathon</h3>
+                            <p>First Runner-Up, national hackathon (July 2025)</p>
+                        </div>
+                    </li>
+                    <li class="award">
+                        <span class="card-icon"><i class="fas fa-flag-checkered"></i></span>
+                        <div>
+                            <h3>Vision 2047 National Hackathon</h3>
+                            <p>National Finalist, Karnataka Edition, RV College of Engineering (December 2025)</p>
+                        </div>
+                    </li>
+                    <li class="award">
+                        <span class="card-icon"><i class="fas fa-square-root-variable"></i></span>
+                        <div>
+                            <h3>Math-O-Mania</h3>
+                            <p>Runner-Up (Silver Medal), Sequence 2026 National Mathematics Fest (February 2026)</p>
+                        </div>
+                    </li>
+                </ul>
 
                 <h3 class="subsection-title">Certificates</h3>
-                <div class="credentials-grid">
-                    <a class="credential-card" href="assets/certificates/icdsa-2026-presentation.jpg" target="_blank" rel="noopener">
+                <div class="cert-grid">
+                    <a class="cert" href="assets/certificates/icdsa-2026-presentation.jpg" target="_blank" rel="noopener">
                         <img src="assets/certificates/icdsa-2026-presentation-thumb.jpg" alt="ICDSA 2026 certificate of presentation" width="640" height="828" loading="lazy">
-                        <div class="credential-body">
+                        <div class="cert-body">
                             <h4>ICDSA 2026, Certificate of Presentation</h4>
                             <p>VIT Mauritius, July 2026</p>
-                            <span class="project-link">View certificate <i class="fas fa-arrow-up-right-from-square"></i></span>
+                            <span class="card-link">View certificate <i class="fas fa-arrow-up-right-from-square"></i></span>
                         </div>
                     </a>
-                    <a class="credential-card" href="assets/certificates/iaccs-xi-2025-konya.jpg" target="_blank" rel="noopener">
+                    <a class="cert" href="assets/certificates/iaccs-xi-2025-konya.jpg" target="_blank" rel="noopener">
                         <img src="assets/certificates/iaccs-xi-2025-konya-thumb.jpg" alt="International Asian Congress on Contemporary Sciences XI certificate" width="640" height="452" loading="lazy">
-                        <div class="credential-body">
+                        <div class="cert-body">
                             <h4>IACCS-XI, Oral Presentation</h4>
                             <p>Konya, T&uuml;rkiye, November 2025</p>
-                            <span class="project-link">View certificate <i class="fas fa-arrow-up-right-from-square"></i></span>
+                            <span class="card-link">View certificate <i class="fas fa-arrow-up-right-from-square"></i></span>
                         </div>
                     </a>
-                    <a class="credential-card" href="assets/certificates/nptel-joy-of-computing.jpg" target="_blank" rel="noopener">
+                    <a class="cert" href="assets/certificates/nptel-joy-of-computing.jpg" target="_blank" rel="noopener">
                         <img src="assets/certificates/nptel-joy-of-computing-thumb.jpg" alt="NPTEL Elite certificate for The Joy of Computing using Python" width="640" height="458" loading="lazy">
-                        <div class="credential-body">
+                        <div class="cert-body">
                             <h4>NPTEL, Joy of Computing using Python</h4>
                             <p>Elite Silver, 80%, IIT Madras, Jul to Oct 2025</p>
-                            <span class="project-link">View certificate <i class="fas fa-arrow-up-right-from-square"></i></span>
+                            <span class="card-link">View certificate <i class="fas fa-arrow-up-right-from-square"></i></span>
                         </div>
                     </a>
-                    <a class="credential-card" href="assets/certificates/merit-scholarship-2025-26.jpg" target="_blank" rel="noopener">
+                    <a class="cert" href="assets/certificates/merit-scholarship-2025-26.jpg" target="_blank" rel="noopener">
                         <img src="assets/certificates/merit-scholarship-2025-26-thumb.jpg" alt="CHRIST Meritorious Scholarship certificate" width="640" height="360" loading="lazy">
-                        <div class="credential-body">
+                        <div class="cert-body">
                             <h4>CHRIST Meritorious Scholarship</h4>
                             <p>Academic year 2025-26</p>
-                            <span class="project-link">View certificate <i class="fas fa-arrow-up-right-from-square"></i></span>
+                            <span class="card-link">View certificate <i class="fas fa-arrow-up-right-from-square"></i></span>
                         </div>
                     </a>
-                    <a class="credential-card" href="assets/certificates/vision-2047-finalist.jpg" target="_blank" rel="noopener">
+                    <a class="cert" href="assets/certificates/vision-2047-finalist.jpg" target="_blank" rel="noopener">
                         <img src="assets/certificates/vision-2047-finalist-thumb.jpg" alt="Vision 2047 National Hackathon finalist recognition award" width="640" height="451" loading="lazy">
-                        <div class="credential-body">
+                        <div class="cert-body">
                             <h4>Vision 2047, Finalist Recognition</h4>
                             <p>RV College of Engineering, December 2025</p>
-                            <span class="project-link">View certificate <i class="fas fa-arrow-up-right-from-square"></i></span>
+                            <span class="card-link">View certificate <i class="fas fa-arrow-up-right-from-square"></i></span>
                         </div>
                     </a>
-                    <a class="credential-card" href="assets/certificates/idea-company-startup-hackathon.jpg" target="_blank" rel="noopener">
+                    <a class="cert" href="assets/certificates/idea-company-startup-hackathon.jpg" target="_blank" rel="noopener">
                         <img src="assets/certificates/idea-company-startup-hackathon-thumb.jpg" alt="The Idea Company Startup Hackathon certificate of achievement" width="640" height="452" loading="lazy">
-                        <div class="credential-body">
+                        <div class="cert-body">
                             <h4>Startup Hackathon, 2nd Position</h4>
                             <p>The Idea Company, July 2025</p>
-                            <span class="project-link">View certificate <i class="fas fa-arrow-up-right-from-square"></i></span>
+                            <span class="card-link">View certificate <i class="fas fa-arrow-up-right-from-square"></i></span>
                         </div>
                     </a>
                 </div>
@@ -589,29 +612,35 @@
         <!-- Contact Section -->
         <section id="contact" class="section alt">
             <div class="container">
-                <h2 class="section-title">Get In Touch</h2>
-                <p class="contact-subtitle">I'm open to internships, research collaborations and conversations about data science and technology. Email is the quickest way to reach me.</p>
-                <div class="contact-info">
-                    <div class="contact-item">
-                        <i class="fas fa-envelope"></i>
-                        <div>
-                            <h4>Email</h4>
-                            <a href="mailto:rajputneekitasingh@gmail.com">rajputneekitasingh@gmail.com</a>
-                        </div>
-                    </div>
-                    <div class="contact-item">
-                        <i class="fas fa-map-marker-alt"></i>
-                        <div>
-                            <h4>Location</h4>
-                            <p>Bangalore, Karnataka</p>
-                        </div>
-                    </div>
+                <div class="section-head">
+                    <h2 class="section-title">Get in touch</h2>
                 </div>
-                <div class="social-links-large">
-                    <a href="https://www.linkedin.com/in/neekitasingh-rajput" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i> LinkedIn</a>
-                    <a href="https://github.com/Neekitasingh-Rajput" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
-                    <a href="https://orcid.org/0009-0008-4499-3274" target="_blank" rel="noopener"><i class="fab fa-orcid"></i> ORCID</a>
-                    <a href="resume.pdf" download="Neekitasingh_Rajput_Resume.pdf"><i class="fas fa-download"></i> Resume</a>
+                <div class="contact-panel">
+                    <div class="contact-main">
+                        <p class="contact-lead">I'm open to research internships, collaborations and corporate consultancy.</p>
+                        <ul class="contact-items">
+                            <li>
+                                <span class="card-icon"><i class="fas fa-envelope"></i></span>
+                                <div>
+                                    <h3>Email</h3>
+                                    <a href="mailto:rajputneekitasingh@gmail.com">rajputneekitasingh@gmail.com</a>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="card-icon"><i class="fas fa-location-dot"></i></span>
+                                <div>
+                                    <h3>Location</h3>
+                                    <p>Bangalore, Karnataka</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="contact-links">
+                        <a href="https://www.linkedin.com/in/neekitasingh-rajput" target="_blank" rel="noopener"><i class="fab fa-linkedin-in"></i> LinkedIn</a>
+                        <a href="https://github.com/Neekitasingh-Rajput" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
+                        <a href="https://orcid.org/0009-0008-4499-3274" target="_blank" rel="noopener"><i class="fab fa-orcid"></i> ORCID</a>
+                        <a href="resume.pdf" download="Neekitasingh_Rajput_Resume.pdf"><i class="fas fa-download"></i> Resume</a>
+                    </div>
                 </div>
             </div>
         </section>

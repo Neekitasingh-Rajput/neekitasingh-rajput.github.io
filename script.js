@@ -26,6 +26,12 @@ document.addEventListener('DOMContentLoaded', function () {
         });
     });
 
+    document.addEventListener('click', function (event) {
+        if (navMenu.classList.contains('active') && !navbar.contains(event.target)) {
+            setMenu(false);
+        }
+    });
+
     document.addEventListener('keydown', function (event) {
         if (event.key === 'Escape' && navMenu.classList.contains('active')) {
             setMenu(false);
