@@ -31,7 +31,7 @@ The site presents my research, projects, experience and credentials in one place
 ## Tech Stack
 
 - HTML5, CSS3 and vanilla JavaScript, with no build step
-- Font Awesome 6 for icons, Google Fonts (Source Serif 4 and Source Sans 3) for typography
+- Font Awesome 6 for icons, Google Fonts (Source Serif 4, Source Sans 3 and JetBrains Mono) for typography
 - Hosted on GitHub Pages
 
 ## Project Structure
@@ -42,6 +42,7 @@ neekitasingh-rajput.github.io/
 |-- style.css
 |-- script.js
 |-- resume.pdf
+|-- Neekitasingh_Research_CV.pdf
 |-- logo.jpg
 |-- favicon.ico
 |-- favicon-16x16.png
@@ -68,7 +69,7 @@ Then visit http://localhost:8000.
 
 ## Updating Content
 
-- **Resume:** replace `resume.pdf`. The download button keeps the filename `Neekitasingh_Rajput_Resume.pdf`.
+- **Resume and Research CV:** replace `resume.pdf` (general resume) or `Neekitasingh_Research_CV.pdf` (research CV). The download buttons keep the friendly filenames `Neekitasingh_Rajput_Resume.pdf` and `Neekitasingh_Rajput_Research_CV.pdf`.
 - **Certificates:** add a full-size image and a 640 px wide thumbnail to `assets/certificates/`, then copy an existing `cert` block in `index.html`.
 - **Placeholder links:** items marked "coming soon" use a `card-link is-disabled` element. Replace it with a normal `<a class="card-link">` once the link is ready. The Quantum ML card currently links to an email request for the code.
 
